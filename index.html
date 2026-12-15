@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everyday History</title>
+<meta name="description" content="Everyday History is a private, local studio that makes short history videos and uploads them to its owner's YouTube channel.">
+<style>
+  :root { --paper:#f6f0e2; --card:#fffaf0; --ink:#211b13; --muted:#655b4b; --accent:#9c3d1c; --line:#d9cdb6; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Segoe UI", system-ui, -apple-system, Arial, sans-serif; font-size:17px; line-height:1.65; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 22px; }
+  a { color:var(--accent); text-underline-offset:2px; }
+  a:hover { color:#6f2a11; }
+  .site-header { border-bottom:1px solid var(--line); background:rgba(255,250,240,.75); }
+  .header-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 24px; padding-top:16px; padding-bottom:16px; }
+  .brand { display:inline-flex; align-items:center; gap:11px; text-decoration:none; color:var(--ink); font-weight:700; letter-spacing:.12em; font-size:15px; }
+  .brand-mark { display:inline-grid; place-items:center; width:34px; height:34px; background:var(--accent); color:#fff7e8; border-radius:6px; font-family:Georgia, "Times New Roman", serif; font-size:15px; letter-spacing:0; }
+  .brand em { font-style:normal; color:var(--accent); }
+  nav { display:flex; flex-wrap:wrap; gap:6px 20px; font-size:15px; }
+  nav a { text-decoration:none; color:var(--ink); border-bottom:1px solid transparent; padding-bottom:2px; }
+  nav a:hover { border-bottom-color:var(--accent); color:var(--accent); }
+  main { padding:46px 0 28px; }
+  .hero { max-width:720px; margin-bottom:34px; }
+  .kicker { margin:0 0 10px; text-transform:uppercase; letter-spacing:.16em; font-size:12.5px; font-weight:700; color:var(--accent); }
+  h1 { font-family:Georgia, "Times New Roman", serif; font-weight:700; font-size:clamp(2rem, 5vw, 3rem); line-height:1.14; margin:0 0 18px; letter-spacing:-.01em; }
+  .lede { font-size:clamp(1.05rem, 2.2vw, 1.2rem); color:var(--muted); margin:0; }
+  .cards { display:grid; gap:18px; }
+  article { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 24px; }
+  h2 { font-family:Georgia, "Times New Roman", serif; font-size:1.32rem; line-height:1.25; margin:0 0 10px; }
+  article p, article ul { margin:0 0 10px; }
+  article p:last-child, article ul:last-child { margin-bottom:0; }
+  ul { padding-left:22px; }
+  li { margin-bottom:6px; }
+  code { font-family:ui-monospace, Consolas, "Courier New", monospace; font-size:.88em; background:#efe6d2; padding:1px 5px; border-radius:4px; overflow-wrap:anywhere; }
+  .note { margin-top:22px; padding:22px 24px; border-left:4px solid var(--accent); background:rgba(255,250,240,.6); border-radius:0 10px 10px 0; }
+  .note h2 { margin-bottom:6px; }
+  .note p { margin:0; color:var(--muted); }
+  .site-footer { border-top:1px solid var(--line); padding:22px 0 30px; color:var(--muted); font-size:14px; }
+  .site-footer p { margin:0 0 4px; }
+  @media (max-width:560px) { main { padding-top:32px; } article, .note { padding:18px; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">EH</span><span>EVERYDAY <em>HISTORY</em></span></a>
+    <nav aria-label="Site links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Everyday History Studio</p>
+    <h1>Small questions from everyday life. Short videos from history.</h1>
+    <p class="lede">Everyday History is a private, local application that makes short history videos for one YouTube channel. It runs on its owner's own computer and uses the YouTube Data API to upload those videos to the owner's own channel.</p>
+  </section>
+
+  <section class="cards" aria-label="About the app">
+    <article>
+      <h2>What the app does</h2>
+      <p>Everyday History Studio writes short scripts about everyday life in history. It makes the voiceover and captions, builds a vertical video, and keeps a weekly review list. The owner checks each video before it goes out.</p>
+    </article>
+
+    <article>
+      <h2>How it uses Google data</h2>
+      <p>With the owner's permission, the app uses the YouTube Data API v3 to:</p>
+      <ul>
+        <li><strong>Upload videos</strong> to the owner's YouTube channel, with a title, description, tags, and a publish time (<code>youtube.upload</code>).</li>
+        <li><strong>Read the connected channel's name and basic details</strong> so the owner can confirm that the right channel is connected (<code>youtube.readonly</code>).</li>
+      </ul>
+      <p>The app does not access other Google accounts. It does not sell or share Google user data. See the <a href="privacy.html">Privacy Policy</a> for full details.</p>
+    </article>
+
+    <article>
+      <h2>Where it runs</h2>
+      <p>The app runs only on the owner's computer. The sign-in token is stored there, encrypted, and never on this website. This website is a simple public information page. It has no login, no forms, no cookies, and no trackers.</p>
+    </article>
+  </section>
+
+  <section class="note">
+    <h2>About this site</h2>
+    <p>This page describes Everyday History Studio, how it uses the YouTube Data API, and how it handles data. Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Everyday History Studio is a private, local application. It is not affiliated with Google or YouTube.</p>
+    <p>Last updated: 15 December 2026</p>
+  </div>
+</footer>
+</body>
+</html>
